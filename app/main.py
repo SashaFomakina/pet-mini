@@ -10,10 +10,13 @@ def health() -> dict[str, str]:
 
 
 @app.get("/vuln-demo")
-def vuln_demo(name: str = Query(..., min_length=1, max_length=50)) -> dict[str, str]:
+def vuln_demo(name: str = Query(..., min_length=1, 
+max_length=50)) -> dict[str, str]:
     """
-    Demo endpoint to illustrate how SAST tools surface unsafe patterns.
-    In a real scenario this could hold both safe and intentionally unsafe flows.
+    Demo endpoint to illustrate how SAST tools 
+    surface unsafe patterns.
+    In a real scenario this could hold both safe 
+    and intentionally unsafe flows.
     """
     return {"hello": name}
 
